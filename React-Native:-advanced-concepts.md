@@ -50,9 +50,9 @@ return <Text>{getPartOfTheDay()}<Text>
 ```
 **Good**  ✅
 
-WelcomeCenter.tsx
-
 ```js
+// WelcomeCenter.tsx
+
 import { getPartOfTheDay } from './utils/WelcomeCenterLogic';
 
 const WelcomeCenter = () => 
@@ -62,11 +62,7 @@ return <Text>{getPartOfTheDay()}<Text>
 
 }
 
-```
-
-WelcomeCenterLogic.tsx
-
-```js
+// WelcomeCenterLogic.tsx
 
 export const getPartOfTheDay = () =>
 {
