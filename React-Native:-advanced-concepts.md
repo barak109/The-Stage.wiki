@@ -12,7 +12,7 @@ Working on a big project gets easy to have conflicts with other developers, in o
 My rule of thumb will be
 - common components/logic will be outside the feature folder and specific content will be include
 Ex:
-
+![](https://user-images.githubusercontent.com/50053032/126937444-9c381a12-c3a9-4e54-b90e-58c1952a5faa.png)
 
 
 
