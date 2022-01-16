@@ -71,4 +71,19 @@ export const getPartOfTheDay = () =>
 
 ```
 
+3. Support Appearance - dark mode/light mode
+Support in light and dark appearance make your user experience better and feel more professional, in Att we create a great system to handle this problem easily.
+
+First, we are mapping the light and dark colors to two consts with the same keys, by mapping the keys with the same name we get the effect of abstraction.
+There is a third const that will contain inside the two const and it will with colors that stay the same in the two apperances
+
+EX:
+
+
+
+ 
+
+
+
+  
 
