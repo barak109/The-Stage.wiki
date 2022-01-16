@@ -9,8 +9,11 @@ In this article I will be happy to share with you a few important points that co
 1. Feature folder -
 
 Working on a big project gets easy to have conflicts with other developers, in our project we have 12 teams, and each team we have 3-6 team members, when splitting the work between the teams per feature folder it's easier to manage the work and reduce conflicts, additionally when separating the code you can easily take this feature to a sperate project like npm/Bit. 
-My rule of thumb will be
-- common components/logic will be outside the feature folder and specific content will be include
+My rule of thumb will be:
+
+- Common components/logic will be outside the feature folder and specific content will be include.
+- Redux will be inside the feature folder with an option to export
+
 Ex:
 ![](https://user-images.githubusercontent.com/50053032/126937444-9c381a12-c3a9-4e54-b90e-58c1952a5faa.png)
 
