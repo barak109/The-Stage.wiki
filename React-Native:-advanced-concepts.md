@@ -58,6 +58,8 @@ return <Text>{getPartOfTheDay()}<Text>
 
 <br />
 
+WelcomeCenter.tsx
+
 **Good**  ✅
 
 <br />
