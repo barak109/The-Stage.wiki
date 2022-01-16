@@ -30,3 +30,68 @@ I have seen this behavior a lot when a developer writes a long component with a 
 Ex:
 
 
+<br />
+
+**Bad**  🔴
+
+<br />
+
+WelcomeCenter.tsx
+
+<br />
+
+```js
+
+const WelcomeCenter = () => 
+{
+
+const getPartOfTheDay = () =>
+{
+.... return "morning"
+}
+
+return <Text>{getPartOfTheDay()}<Text>
+
+}
+
+```
+
+<br />
+
+**Good**  ✅
+
+<br />
+
+
+<br />
+
+```js
+import { getPartOfTheDay } from './utils/WelcomeCenterLogic';
+
+const WelcomeCenter = () => 
+{
+
+return <Text>{getPartOfTheDay()}<Text>
+
+}
+
+```
+
+<br />
+
+WelcomeCenterLogic.tsx
+
+<br />
+
+```js
+
+export const getPartOfTheDay = () =>
+{
+.... return "morning"
+}
+
+```
+
+<br />
+
+
