@@ -21,7 +21,7 @@ Ex:
 
 
 2. Take logic outside of the components -
-I have seen this behavior a lot when a developer writes a long component with a bunch of logic and then when a new developer wants to do changes in the code it could take days and not hours, I like to take my logic outside the component in a new file that dedicated to logic functions and if neccery use it as a callback and pass the relevant parameters, in that way you code will be more:
+I have seen this behavior a lot when a developer writes a long component with a bunch of logic and then when a new developer wants to do changes in the code it could take days and not hours, I like to take my logic outside the component in a new file that dedicated to logic functions and if neccery use it as a callback and pass the relevant parameters, in that way your code will be more:
 
 - understandable and clean with the name that mentions the purpose of the function
 - it can be reusable in other functions too
@@ -29,16 +29,9 @@ I have seen this behavior a lot when a developer writes a long component with a 
 
 Ex:
 
-
-<br />
-
 **Bad**  🔴
 
-<br />
-
 WelcomeCenter.tsx
-
-<br />
 
 ```js
 
@@ -55,17 +48,9 @@ return <Text>{getPartOfTheDay()}<Text>
 }
 
 ```
-
-<br />
-
-WelcomeCenter.tsx
-
 **Good**  ✅
 
-<br />
-
-
-<br />
+WelcomeCenter.tsx
 
 ```js
 import { getPartOfTheDay } from './utils/WelcomeCenterLogic';
@@ -79,11 +64,7 @@ return <Text>{getPartOfTheDay()}<Text>
 
 ```
 
-<br />
-
 WelcomeCenterLogic.tsx
-
-<br />
 
 ```js
 
@@ -93,7 +74,5 @@ export const getPartOfTheDay = () =>
 }
 
 ```
-
-<br />
 
 
