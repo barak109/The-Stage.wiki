@@ -15,6 +15,7 @@ My rule of thumb will be:
 - Redux will be inside the feature folder with an option to export
 
 Ex:
+
 ![](https://user-images.githubusercontent.com/50053032/126937444-9c381a12-c3a9-4e54-b90e-58c1952a5faa.png)
 
 
