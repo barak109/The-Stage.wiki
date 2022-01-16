@@ -1,4 +1,4 @@
-**Introduction - **
+**Introduction -**
 
 Back in the days when I started to learn React Native, I was really impressed by how easy I can build an app for both platforms Android, iOS.
 
