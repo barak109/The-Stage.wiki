@@ -75,15 +75,40 @@ export const getPartOfTheDay = () =>
 Support in light and dark appearance make your user experience better and feel more professional, in Att we create a great system to handle this problem easily.
 
 First, we are mapping the light and dark colors to two consts with the same keys, by mapping the keys with the same name we get the effect of abstraction.
-There is a third const that will contain inside the two const and it will with colors that stay the same in the two apperances
+There is a third const that will contain inside the two const and it will with colors that stay the same in the two appearances
 
 EX:
 
 ![](https://user-images.githubusercontent.com/50053032/149674504-bd760b6e-682a-4cd2-b502-8857dcf4af19.png)
 
- 
+```js
 
+ export default ({ title, subTitle }: Props): ReactElement => {
+  const styles = useStylesWithColors(stylesBuilder);
 
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>{title}</Text>
+      <Text style={styles.subTitle}>{subTitle}</Text>
+    </View>
+  );
+};
+
+const stylesBuilder: SB = ({ GRAY_800, GRAY_700 }) => ({
+  container: {
+    flex: 1,
+    flexDirection: 'row',
+  },
+  title: {
+    color: GRAY_800,
+  },
+  subTitle: {
+    color: GRAY_700,
+    marginTop: Spacing.S,
+  },
+});
+
+```
 
   
 
