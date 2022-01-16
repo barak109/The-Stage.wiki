@@ -6,3 +6,15 @@ After dirtying my hands and building a few apps on the road I learned important 
 
 In this article I will be happy to share with you a few important points that could help you, the article is geared towards developers at any level of React Native development.
  
+1. Feature folder -
+
+Working on a big project gets easy to have conflicts with other developers, in our project we have 12 teams, and each team we have 3-6 team members, when splitting the work between the teams per feature folder it's easier to manage the work and reduce conflicts, additionally when separating the code you can easily take this feature to a sperate project like npm/Bit. 
+My rule of thumb will be
+- common components/logic will be outside the feature folder and specific content will be include
+Ex:
+
+
+
+
+
+
