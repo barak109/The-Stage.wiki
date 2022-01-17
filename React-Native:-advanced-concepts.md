@@ -117,6 +117,7 @@ useStylesWithColors will look like this:
 ```js
 import { useMemo } from 'react';
 import { StyleSheet, useColorScheme } from 'react-native';
+import { darkModeColors, lightModeColors} from '@theme/colors';
 
 export const useStylesWithColors = (stylesBuilder: StylesBuilder) => {
   const isDarkMode = useColorScheme() === ThemeModes.DARK;
