@@ -31,7 +31,9 @@ My rule of thumb will be:
 I have seen this behavior a lot when a developer writes a long component with a bunch of logic and then when a new developer wants to do changes in the code it could take days and not hours, I like to write my logic outside the component in a new file that dedicated to logic functions and if necessary use it as a callback and pass the relevant parameters, in that way your code will be more:
 
 - understandable and clean with a function name that mentions the purpose of the logic
+
 - the logic can be reusable in other components too
+
 - it's easier to test it with a unit test when it's an independent function.
 
 
