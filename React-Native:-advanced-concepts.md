@@ -121,10 +121,13 @@ import { darkModeColors, lightModeColors} from '@theme/colors';
 
 export const useStylesWithColors = (stylesBuilder: StylesBuilder) => {
   const isDarkMode = useColorScheme() === ThemeModes.DARK;
-  return useMemo(() => StyleSheet.create(stylesBuilder(isDarkMode ? darkModeColors : lightModeColors)), [stylesBuilder, isDarkMode]);
+  const createStyleSheetWithTheme = () => StyleSheet.create(stylesBuilder(isDarkMode ? darkModeColors : lightModeColors))
+  return useMemo(createStyleSheetWithTheme, [stylesBuilder, isDarkMode]);
 };
 
 ```
+
+The function checks which theme your app is using, after that we build the style with the correct theme every time one of the dependencies 'stylesBuilder' or 'isDarkMode' is changed.
 
   
 
