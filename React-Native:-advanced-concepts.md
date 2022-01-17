@@ -154,11 +154,12 @@ The function checks which theme your app is using, after that we build the style
 
 <br/>
 
-Handling different sizes of fonts can be really tricky if you don't do special support, when the user will increase his default phone font size it's will look bad, but if you keep it simple with some concepts it gets easy:
+Handling different sizes of font can be really tricky if you don't do special support, when the user will increase his default phone font size it's will look bad, but if you keep it simple with some concepts it gets easy:
 
+<br/>
 
-- Limit your font size, your app should get a max value for the font size and support it this range.
-In our app we support between the range of 0 to 2 
+- Limit your font size, your app should get a max value for the font size and support it in this range.
+In our app, we support the values between the range of 0 to 2 
 
 <br/>
 
@@ -171,21 +172,19 @@ const MAX_FONT_SIZE_MULTIPLIER = 2
 ```
 <br/>
 
-- Limit your number of lines for unimportant text, and if this text is important wrap it with ScrollView and swipe up to see the hidden content.
+- Limit your number of lines for unimportant text(it will show 3 dots '...'), and if this text is important wrap it with ScrollView and swipe up to see the hidden content.
 
 <br/>
 
 ```js
 
-const MAX_FONT_SIZE_MULTIPLIER = 2
-
-<Text numberOfLines={MAX_FONT_SIZE_MULTIPLIER}>Bla</Text>
+<Text numberOfLines={3}>Bla</Text>
 
 ```
 
 <br/>
 
-- Prevent creating a calculation between different sizes of fonts, it makes the code unstable and can cause bugs, or twitches of the Element, the correct way is to use flex to handle spaces when you have limited space, and use margin if you want to keep the size of the spaces the same.
+- Prevent creating a logic UI calculation between different sizes of fonts, it makes the code unstable and can cause bugs or twitches of the Element, the correct way is to use flex to handle spaces when you have limited space or use margin if you want to keep the size of the spaces the same.
 
 <br/>
 
@@ -197,7 +196,7 @@ const MAX_FONT_SIZE_MULTIPLIER = 2
 <br/>
 
 React Native is amazing, There is a big community, a lot of solutions, components, structures, and so on and so on,
-it's important to learn the best practises and the right design patterns, and from there the sky isn't the limit.
+it's important to learn the best practices and the right design patterns, and from there the sky isn't the limit.
 
 I hope you’re now feeling more familiar with what’s going on in a React Native app.
 
