@@ -131,6 +131,8 @@ The function checks which theme your app is using, after that we build the style
 
  4. Support accessibility with big/small font - 
 
+![](https://user-images.githubusercontent.com/50053032/149828414-07da087a-98a7-4b99-a0c7-a735f21b7047.jpeg)
+
  Handling with different fonts in accessebility it's a big mess and it's easy to get complicated, i learn some consepets that help me to do that easily.
 
 - Limit your font size, your app should get a max value for the font size and support it this range.
