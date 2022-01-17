@@ -17,8 +17,10 @@ Working on a big project gets easy to have code conflicts with other developers,
 My rule of thumb will be:
 
 - Common component/logic will be outside the feature folder and specific content will be inside.
+
 - Redux will be inside the feature folder with an option to export
 
+<br/>
 
 ![](https://user-images.githubusercontent.com/50053032/126937444-9c381a12-c3a9-4e54-b90e-58c1952a5faa.png)
 
