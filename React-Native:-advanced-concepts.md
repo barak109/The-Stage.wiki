@@ -19,7 +19,6 @@ My rule of thumb will be:
 - Common component/logic will be outside the feature folder and specific content will be inside.
 - Redux will be inside the feature folder with an option to export
 
-Ex:
 
 ![](https://user-images.githubusercontent.com/50053032/126937444-9c381a12-c3a9-4e54-b90e-58c1952a5faa.png)
 
@@ -33,7 +32,6 @@ I have seen this behavior a lot when a developer writes a long component with a 
 - the logic can be reusable in other components too
 - it's easier to test it with a unit test when it's an independent function.
 
-Ex:
 
 **Bad**  🔴
 
@@ -76,6 +74,8 @@ export const getPartOfTheDay = () =>
 }
 
 ```
+
+<br/>
 
 3. Support Appearance - dark mode/light mode
 Support in light and dark appearance make your user experience better and feel more professional, in Att we create a great system to handle this problem easily.
