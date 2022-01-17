@@ -2,11 +2,13 @@
 
 Back in the days when I started to learn React Native, I was really impressed by how easy I can build an app for both platforms Android, iOS.
 
-After dirtying my hands and building a few apps on the road, I learned important principles that help me to build a better performance, cleaner, and readability code for the next developers.
+After dirtying my hands and building a few apps on the road, I learned a few important principles that help me to build a better performance, cleaner, and readability code for the next developers.
 
 In this article I will be happy to share with you a few important points that could help you, the article is geared towards developers at any level of React Native development.
  
-1. Feature folder -
+<br/>
+
+### 1. Feature folder -
 
 Working on a big project gets easy to have conflicts with other developers, in our project we have 12 teams, and each team we have 3-6 team members, when splitting the work between the teams per feature folder it's easier to manage the work and reduce conflicts, additionally when separating the code you can easily take this feature to a sperate project like npm/Bit. 
 
