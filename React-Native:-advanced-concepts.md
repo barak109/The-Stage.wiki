@@ -1,3 +1,5 @@
+<br/>
+
 ### Introduction-
 
 Back in the days when I started to learn React Native, I was really impressed by how easy I can build an app for both platforms Android, iOS.
@@ -21,6 +23,7 @@ Ex:
 
 ![](https://user-images.githubusercontent.com/50053032/126937444-9c381a12-c3a9-4e54-b90e-58c1952a5faa.png)
 
+<br/>
 
 ### 2. Take logic outside of the components -
 
