@@ -158,4 +158,6 @@ const MAX_FONT_SIZE_MULTIPLIER = 2
 
 ```
 
+- Prevent creating a calculation between different sizes of fonts, it makes the code unstable and can cause bugs, or twitches of the Element, the correct way is to use flex to handle spaces when you have limited space, and use margin if you want to keep the size of the spaces the same.
+
 
