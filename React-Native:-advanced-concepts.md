@@ -160,4 +160,12 @@ const MAX_FONT_SIZE_MULTIPLIER = 2
 
 - Prevent creating a calculation between different sizes of fonts, it makes the code unstable and can cause bugs, or twitches of the Element, the correct way is to use flex to handle spaces when you have limited space, and use margin if you want to keep the size of the spaces the same.
 
+Conclusion:
+
+React Native is amazing, There is a big community, a lot of solutions, components, structures, and so on and so on,
+it's important to learn the best practises and the right design patterns, and from there the sky isn't the limit.
+
+I hope you’re now feeling more familiar with what’s going on in a React Native app.
+
+Thanks for reading! What are your thoughts? What topic in React Native would you like to read about next?
 
