@@ -81,13 +81,15 @@ export const getPartOfTheDay = () =>
 
 <br/>
 
-3. Support Appearance - dark mode/light mode
-Support in light and dark appearance make your user experience better and feel more professional, in Att we create a great system to handle this problem easily.
+### 3. Support Appearance - dark mode/light mode
 
-First, we are mapping the light and dark colors to two consts with the same keys, by mapping the keys with the same name we get the effect of abstraction.
-There is a third const that will contain inside the two const and it will with colors that stay the same in the two appearances
+Support in light and dark appearance make your user experience better and the feeling more professional, in AT&T we create a great system to handle this problem easily.
 
-EX:
+First, we are mapping the light and dark colors to two different consts with the same keys, by mapping the keys with the same name we get the effect of abstraction.
+
+There is a third const that will be contained inside the two other consts and its purpose is to contain the colors that stay the same in the two appearances.
+
+<br/>
 
 ![](https://user-images.githubusercontent.com/50053032/149674504-bd760b6e-682a-4cd2-b502-8857dcf4af19.png)
 
@@ -119,10 +121,13 @@ const stylesBuilder: SB = ({ GRAY_800, GRAY_700 }) => ({
 });
 
 ```
+<br/>
 
-In this example we use 'useStylesWithColors' function to take transfer the color with the correct theme.
+In this example, we use 'useStylesWithColors' function to transfer the color with the correct theme.
 
 useStylesWithColors will look like this:
+
+<br/>
 
 ```js
 import { useMemo } from 'react';
@@ -136,19 +141,26 @@ export const useStylesWithColors = (stylesBuilder: StylesBuilder) => {
 };
 
 ```
+<br/>
 
-The function checks which theme your app is using, after that we build the style with the correct theme every time one of the dependencies 'stylesBuilder' or 'isDarkMode' is changed.
 
- 4. Support accessibility with big/small font - 
+The function checks which theme your app is using, after that we build the style with the correct theme, every time one of the dependencies 'stylesBuilder' or 'isDarkMode' were changed we will run 'createStyleSheetWithTheme' function again and update the style.
+
+<br/>
+
+###  4. Support accessibility with big/small font - 
 
 ![](https://user-images.githubusercontent.com/50053032/149828414-07da087a-98a7-4b99-a0c7-a735f21b7047.jpeg)
 
- Handling with different fonts in accessebility it's a big mess and it's easy to get complicated, i learn some consepets that help me to do that easily.
+<br/>
+
+Handling different sizes of fonts can be really tricky if you don't do special support, when the user will increase his default phone font size it's will look bad, but if you keep it simple with some concepts it gets easy:
+
 
 - Limit your font size, your app should get a max value for the font size and support it this range.
 In our app we support between the range of 0 to 2 
 
-Ex:
+<br/>
 
 ```js
 
@@ -157,8 +169,11 @@ const MAX_FONT_SIZE_MULTIPLIER = 2
 <Text maxFontSizeMultiplier={MAX_FONT_SIZE_MULTIPLIER}>Bla</Text>
 
 ```
+<br/>
 
 - Limit your number of lines for unimportant text, and if this text is important wrap it with ScrollView and swipe up to see the hidden content.
+
+<br/>
 
 ```js
 
@@ -168,9 +183,18 @@ const MAX_FONT_SIZE_MULTIPLIER = 2
 
 ```
 
+<br/>
+
 - Prevent creating a calculation between different sizes of fonts, it makes the code unstable and can cause bugs, or twitches of the Element, the correct way is to use flex to handle spaces when you have limited space, and use margin if you want to keep the size of the spaces the same.
 
-Conclusion:
+<br/>
+
+<br/>
+
+
+### Conclusion:
+
+<br/>
 
 React Native is amazing, There is a big community, a lot of solutions, components, structures, and so on and so on,
 it's important to learn the best practises and the right design patterns, and from there the sky isn't the limit.
@@ -178,3 +202,8 @@ it's important to learn the best practises and the right design patterns, and fr
 I hope you’re now feeling more familiar with what’s going on in a React Native app.
 
 Thanks for reading! What are your thoughts? What topic in React Native would you like to read about next?
+
+<br/>
+<br/>
+<br/>
+
