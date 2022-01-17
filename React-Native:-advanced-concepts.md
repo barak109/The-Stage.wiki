@@ -129,5 +129,31 @@ export const useStylesWithColors = (stylesBuilder: StylesBuilder) => {
 
 The function checks which theme your app is using, after that we build the style with the correct theme every time one of the dependencies 'stylesBuilder' or 'isDarkMode' is changed.
 
-  
+ 4. Support accessibility with big/small font - 
+
+ Handling with different fonts in accessebility it's a big mess and it's easy to get complicated, i learn some consepets that help me to do that easily.
+
+- Limit your font size, your app should get a max value for the font size and support it this range.
+In our app we support between the range of 0 to 2 
+
+Ex:
+
+```js
+
+const MAX_FONT_SIZE_MULTIPLIER = 2
+
+<Text maxFontSizeMultiplier={MAX_FONT_SIZE_MULTIPLIER}>Bla</Text>
+
+```
+
+- Limit your number of lines for unimportant text, and if this text is important wrap it with ScrollView and swipe up to see the hidden content.
+
+```js
+
+const MAX_FONT_SIZE_MULTIPLIER = 2
+
+<Text numberOfLines={MAX_FONT_SIZE_MULTIPLIER}>Bla</Text>
+
+```
+
 
