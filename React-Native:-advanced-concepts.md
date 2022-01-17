@@ -110,5 +110,20 @@ const stylesBuilder: SB = ({ GRAY_800, GRAY_700 }) => ({
 
 ```
 
+In this example we use 'useStylesWithColors' function to take transfer the color with the correct theme.
+
+useStylesWithColors will look like this:
+
+```js
+import { useMemo } from 'react';
+import { StyleSheet, useColorScheme } from 'react-native';
+
+export const useStylesWithColors = (stylesBuilder: StylesBuilder) => {
+  const isDarkMode = useColorScheme() === ThemeModes.DARK;
+  return useMemo(() => StyleSheet.create(stylesBuilder(isDarkMode ? darkModeColors : lightModeColors)), [stylesBuilder, isDarkMode]);
+};
+
+```
+
   
 
